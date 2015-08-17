@@ -1,0 +1,1 @@
+Blank Particles have a starting potential of 500. (WIP)
